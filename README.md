@@ -2,7 +2,7 @@
 
 ## Estudante
 
-**Nome completo:** [Lucas Delabernarda, Guilherme Seidl, Gustavo Ferreira, Vagner Giraldino]
+**Nome completo:** [Lucas Delabernarda]
 
 ---
 
